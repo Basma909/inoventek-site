@@ -1,6 +1,6 @@
 :root{--ink:#0a1a2f;--ink2:#12294a;--blue:#1f5fd6;--blue-d:#174cae;--sky:#e8eefb;--paper:#f7f8fa;--mint:#2fd1a0;--text:#18263b;--muted:#4f5f78;--line:#d9e0ec;--white:#fff;--r:14px}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:104px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--white);color:var(--text);font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:17px;line-height:1.65;padding-bottom:env(safe-area-inset-bottom,0)}
 img,svg{max-width:100%;display:block}
 a{color:var(--blue)}
@@ -233,5 +233,8 @@ input:hover,select:hover,textarea:hover{border-color:#8fa3c6}
 @media (max-width:640px){.cards{grid-template-columns:1fr}.cards>.card,.cards>.card:nth-child(odd):last-child,.cards>.card:nth-child(3n+1):nth-last-child(2){grid-column:auto}}
 
 /* INOVENTEK logo */
-.brand img.logo{width:auto;height:52px;display:block}
-footer .brand img.logo{height:42px}@media (max-width:640px){.brand img.logo{height:40px}}
+.site-header .wrap{min-height:92px}
+.brand img.logo{display:block;flex:none;max-width:none;height:60px;width:288px}
+footer .brand img.logo{height:48px;width:230px}
+@media (max-width:640px){.site-header .wrap{min-height:78px}.brand img.logo{height:46px;width:221px}}
+@media (max-width:380px){.brand img.logo{height:40px;width:192px}}
