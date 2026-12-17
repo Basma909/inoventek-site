@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://basma909.github.io/inoventek-site/sitemap.xml
