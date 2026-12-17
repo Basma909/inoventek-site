@@ -14,11 +14,12 @@
 .h-console{margin:0;position:relative}
 .h-console svg{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 60px rgba(3,10,25,.55))}
 .h-console figcaption{margin-top:14px;font-size:14px;color:#8ea6cc}
-.hc-t{font-size:13px;fill:#dbe6f7;font-family:inherit}
+.h-console svg text,.h-pitch svg text{font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.hc-t{font-size:13px;fill:#dbe6f7}
 .hc-dim{fill:#8ea6cc}
 .hc-mint{fill:#2fd1a0;font-weight:600}
 .hc-amber{fill:#f5b544;font-weight:600;font-size:12px}
-.hc-n{font-size:30px;font-weight:700;fill:#fff;font-family:inherit;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.hc-n{font-size:30px;font-weight:700;fill:#fff;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 
 /* the one orchestrated moment: data draws in on load */
 @media (prefers-reduced-motion:no-preference){
@@ -62,8 +63,8 @@
 .h-sport{background:var(--paper);padding:104px 0}
 .h-sport-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;align-items:center}
 .h-pitch svg{width:100%;height:auto}
-.hp-l{font-size:12px;fill:#4f5f78;font-family:inherit}
-.hp-v{font-size:17px;font-weight:700;fill:#0a1a2f;font-family:inherit}
+.hp-l{font-size:12px;fill:#4f5f78}
+.hp-v{font-size:17px;font-weight:700;fill:#0a1a2f}
 .h-sport h2{margin-bottom:18px}
 .h-lead.dark-ink{color:var(--muted)}
 .h-ticks{list-style:none;margin:0 0 32px;padding:0}
