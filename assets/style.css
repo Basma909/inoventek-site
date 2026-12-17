@@ -233,6 +233,5 @@ input:hover,select:hover,textarea:hover{border-color:#8fa3c6}
 @media (max-width:640px){.cards{grid-template-columns:1fr}.cards>.card,.cards>.card:nth-child(odd):last-child,.cards>.card:nth-child(3n+1):nth-last-child(2){grid-column:auto}}
 
 /* INOVENTEK logo */
-.brand .logo{width:auto;height:34px;display:block}
-footer .brand .logo{height:30px}footer .brand .lt{fill:#1f5fd6}
-@media (max-width:640px){.brand .logo{height:28px}}
+.brand img.logo{width:auto;height:52px;display:block}
+footer .brand img.logo{height:42px}@media (max-width:640px){.brand img.logo{height:40px}}
