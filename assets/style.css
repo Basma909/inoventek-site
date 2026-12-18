@@ -234,7 +234,7 @@ input:hover,select:hover,textarea:hover{border-color:#8fa3c6}
 
 /* INOVENTEK logo */
 .site-header .wrap{min-height:92px}
-.brand img.logo{display:block;flex:none;max-width:none;height:56px;width:308px}
-footer .brand img.logo{height:44px;width:242px}
-@media (max-width:640px){.site-header .wrap{min-height:78px}.brand img.logo{height:42px;width:231px}}
-@media (max-width:380px){.brand img.logo{height:36px;width:198px}}
+.brand img.logo{display:block;flex:none;max-width:none;height:48px;width:280px}
+footer .brand img.logo{height:40px;width:233px}
+@media (max-width:640px){.site-header .wrap{min-height:78px}.brand img.logo{height:38px;width:222px}}
+@media (max-width:380px){.brand img.logo{height:32px;width:187px}}
